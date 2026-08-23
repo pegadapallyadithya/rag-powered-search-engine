@@ -1,3 +1,26 @@
+# Virtual environment
 venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Environment variables
 .env
+
+# ChromaDB / vector database data
+data/vector_db/
+chroma_db/
+
+# Uploaded documents
+data/documents/
+
+# Streamlit files
+.streamlit/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
