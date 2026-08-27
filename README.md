@@ -6,7 +6,7 @@ The application searches the uploaded documents using a vector database and gene
 
 ---
 
-## Features
+## 🚀 Features
 
 - Upload one or multiple PDF documents
 - Extract text from PDF files
@@ -25,7 +25,7 @@ The application searches the uploaded documents using a vector database and gene
 
 ---
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - Streamlit
@@ -37,7 +37,7 @@ The application searches the uploaded documents using a vector database and gene
 
 ---
 
-## Project Architecture
+## 🏗️ Project Architecture
 
 ```text
 User Uploads PDF
@@ -66,8 +66,7 @@ Llama 3
         ▼
 AI Generated Answer
 
-Project Structure
-
+📁 Project Structure
 rag-powered-search-engine/
 │
 ├── app/
@@ -79,30 +78,26 @@ rag-powered-search-engine/
 │   ├── text_splitter.py
 │   └── vector_store.py
 │
-├── data/
-│
 ├── .gitignore
 ├── requirements.txt
 └── README.md
 
-Installation
-1. Clone the repository
-git clone <your-github-repository-url>
+⚙️ Installation
 
+1. Clone the repository
+git clone https://github.com/pegadapallyadithya/rag-powered-search-engine.git
 2. Move into the project folder
 cd rag-powered-search-engine
-
 3. Create a virtual environment
 python -m venv venv
-
 4. Activate the virtual environment
-Windows:
-venv\Scripts\activate
 
+Windows:
+
+venv\Scripts\activate
 5. Install required packages
 pip install -r requirements.txt
-
-Ollama Setup
+🤖 Ollama Setup
 
 Install Ollama and download the Llama 3 model:
 
@@ -110,7 +105,7 @@ ollama pull llama3
 
 Make sure Ollama is running before starting the application.
 
-Run the Application
+▶️ Run the Application
 
 From the app folder, run:
 
@@ -118,35 +113,37 @@ streamlit run streamlit_app.py
 
 Then open the local Streamlit URL in your browser.
 
-1.How It Works
-2.Upload one or more PDF documents.
-3.Click Process Documents.
-4.The application extracts text from the PDFs.
-5.The text is split into smaller chunks.
-6.The chunks are stored in ChromaDB.
-7.Ask a question about the uploaded documents.
-8.The application performs semantic search.
-9.Relevant document content is sent to Llama 3.
-10.The AI generates an answer based only on the retrieved context.
-11.The application displays the answer and source document names.
+🔄 How It Works
+Upload one or more PDF documents.
+Click Process Documents.
+The application extracts text from the PDFs.
+The text is split into smaller chunks.
+The chunks are converted into vector embeddings and stored in ChromaDB.
+Ask a question about the uploaded documents.
+The application performs semantic search to find relevant chunks.
+Relevant document content is retrieved.
+The retrieved context is sent to Llama 3.
+The AI generates an answer based on the retrieved context.
+The application displays the answer and source document names.
 
-Example Questions
-1.What are the working hours?
-2.What is the notice period?
-3.How many casual leaves are allowed?
-4.What is the remote work policy?
-
+💡 Example Questions
+What are the working hours?
+What is the notice period?
+How many casual leaves are allowed?
+What is the remote work policy?
 Give me a summary of the documents.
-*Future Improvements
-*Support DOCX, CSV, and Excel files
-*User authentication
-*Persistent chat history
-*Document management dashboard
-*Advanced document analytics
-*Cloud deployment
-*Multi-user support
 
-Author:
+🚀 Future Improvements
+Support DOCX, CSV, and Excel files
+User authentication
+Persistent chat history
+Document management dashboard
+Advanced document analytics
+Cloud deployment
+Multi-user support
+
+👨‍💻 Author
+
 Adithya Pegadapally
 
-Data Analytics | Python | Machine Learning | Generative AI
+Aspiring AI Engineer | Python | Machine Learning | Generative AI
