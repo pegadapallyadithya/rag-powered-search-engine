@@ -1,6 +1,9 @@
-streamlit
-langchain
-langchain-community
-langchain-ollama
-chromadb
-pypdf
+# Pinned to compatible major/minor ranges (tested API surface).
+# Exact patch versions can move; these ranges keep the app working.
+streamlit>=1.37,<2.0
+langchain-text-splitters>=0.2,<1.0
+langchain-ollama>=0.2,<1.0
+chromadb>=0.5,<1.0
+sentence-transformers>=3.0,<4.0
+pypdf>=4.2,<6.0
+python-dotenv>=1.0,<2.0

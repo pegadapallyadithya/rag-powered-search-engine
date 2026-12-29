@@ -1,0 +1,42 @@
+# RAG app + Ollama (Llama 3) together.
+#   docker compose up --build
+#   docker compose exec ollama ollama pull llama3   # first time only
+#   open http://localhost:8501
+# Configuration comes from environment variables; copy .env.example to
+# .env beside this file to override (compose reads it automatically).
+services:
+  app:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-all-MiniLM-L6-v2}
+      WORKSPACE_ID: ${WORKSPACE_ID:-default}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-25}
+      OCR_ENABLED: ${OCR_ENABLED:-false}
+      GROUNDING_STRICT: ${GROUNDING_STRICT:-true}
+    volumes:
+      - rag-data:/app/data
+    depends_on:
+      - ollama
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama-models:/root/.ollama
+    # GPU (optional): uncomment if the host has an NVIDIA GPU + toolkit.
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+    restart: unless-stopped
+
+volumes:
+  rag-data:        # ChromaDB index, caches, embedding model download
+  ollama-models:   # Llama 3 weights (several GB)
