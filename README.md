@@ -1,5 +1,6 @@
 # RAG Document Search Engine
 
+
 ## ▶ START HERE (open in VS Code)
 
 1. Open this folder in VS Code (`File > Open Folder`).
@@ -383,3 +384,5 @@ out-of-scope questions (must reply "I could not find the answer...").
   not authentication. Docker deployment is included; put it behind
   your platform's auth for multi-user hosting.
 - First run downloads the embedding model (~90 MB) and needs Ollama running.
+**Live demo:** https://rag-search-adithya.streamlit.app/ (free Streamlit Community Cloud; no hosted Ollama/Llama 3, so LLM generation may be unavailable there - upload/indexing/retrieval run hosted, full generation locally with Ollama)
+
