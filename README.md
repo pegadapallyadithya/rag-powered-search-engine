@@ -22,8 +22,7 @@ the original document.
 > (app + Ollama) for when you want to host it.
 
 ![UI preview](docs/screenshots/ui-preview.png)
-*UI preview mock — replace with a real screenshot after running the app
-(see `docs/screenshots/README.md`).*
+*UI preview - real screenshot of the Streamlit app.*
 
 ## Features
 
